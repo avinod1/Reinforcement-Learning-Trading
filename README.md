@@ -9,3 +9,6 @@ Trained and evaluated on historical SPY (S&P 500) data, growing the initial capi
 $15,625.89 (+56.26%) vs. $12,837.34 (+28.37%) for buy-and-hold baseline.
 
 ![Project screenshot](Q-Learning - highest return.jpg)
+<p align="center">
+  <img src="Q-Learning - highest return.jpg" alt="Project screenshot" width="500">
+</p>
